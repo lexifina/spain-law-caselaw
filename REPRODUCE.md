@@ -1,0 +1,1 @@
+Built by Lexifina's escaselaw scripts: fetch.py reads every resolution page of the Tribunal Constitucional's Sistema HJ (hj.tribunalconstitucional.es/HJ/es/Resolucion/Show/<id>); build.py writes one file and one commit per resolution in decision-date order and leaves out protected cases.
